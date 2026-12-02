@@ -1,0 +1,442 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | Vow & Bloom Wedding Planning</title>
+    <meta
+    name="description"
+    content="Contact Vow & Bloom to explore wedding planning services and share your ideas for your special day.">
+    <!-- browser tab icon -->
+    <link rel="icon" type="image/png" href="images/favicon-48x48.png">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header and Navigation -->
+    <header class="site-header">
+        <a href="index.html" class="brand">
+
+            <img
+                src="images/vow-and-bloom-logo-v1.png"
+                alt=""
+                class="brand-logo"
+                width="65"
+                height="50"
+            >
+
+            <span class="brand-text">
+                <span class="brand-name">Vow & Bloom</span>
+                <span class="brand-subtitle">WEDDING PLANNING</span>
+            </span>
+
+        </a>
+
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li>
+                    <a href="contact.html" class="nav-cta" aria-current="page">
+                        Contact Us
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    
+    <main>
+
+        <!-- Contact Page Banner -->
+        <section class="page-banner">
+            <p class="section-eyebrow">
+                WE'D LOVE TO HEAR YOUR STORY
+            </p>
+
+            <h1>Contact Us</h1>
+
+            <p>
+                Every beautiful celebration begins
+                with a conversation.
+            </p>
+        </section>
+
+        <!-- Contact Information and Form -->
+        <section class="contact-section">
+
+            <div class="container contact-layout">
+
+                <!-- Contact Introduction -->
+                <div class="contact-info">
+
+                    <h2>Tell Us About Your Special Day</h2>
+
+                    <p>
+                        Whether you're beginning your wedding
+                        planning journey or putting together
+                        the finishing touches, we'd love
+                        to hear about your celebration.
+                    </p>
+
+                    <p>
+                        Complete the enquiry form and share
+                        a few details about your wedding vision.
+                    </p>
+
+                    <div class="contact-details">
+
+                        <h3>Get in Touch</h3>
+
+                        <p>
+                            <strong>Email:</strong>
+                            <a href="mailto:hello@vowandbloom.com.au">
+                                hello@vowandbloom.com.au
+                            </a>
+                        </p>
+
+                        <p>
+                            <strong>Consultations:</strong>
+                            By enquiry
+                        </p>
+
+                        <p>
+                            <strong>Office Location:</strong>
+                        </p>
+                        <address>11 York Street Sydney NSW 2000</address>
+                        
+
+                        <div class="office-map">
+                            <!-- Embedded Google Maps -->
+                             <iframe 
+                             title="Map showing the Vow and Bloom demonstration location in Sydney"
+                             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7497.264148979651!2d151.20292357628605!3d-33.865301518878745!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b12ae3fb3f84d5b%3A0xaa71ff9edd6d8610!2s11%20York%20St%2C%20Sydney%20NSW%202000!5e1!3m2!1sen!2sau!4v1796208294432!5m2!1sen!2sau" 
+                             width="400" height="300" style="border:0;" 
+                             allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Wedding Enquiry Form -->
+                <div class="contact-form-container">
+
+                    <h2>Wedding Enquiry</h2>
+
+                    <p>
+                        Fields marked with * are required.
+                    </p>
+
+                    <form id="contact-form">
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+                                <label for="first-name">
+                                    First Name *
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="first-name"
+                                    name="firstName"
+                                    autocomplete="given-name"
+                                    minlength="2"
+                                    maxlength="60"
+                                    required
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="last-name">
+                                    Last Name *
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="last-name"
+                                    name="lastName"
+                                    autocomplete="family-name"
+                                    minlength="2"
+                                    maxlength="60"
+                                    required
+                                >
+                            </div>
+
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">
+                                Email Address *
+                            </label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                autocomplete="email"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">
+                                Phone Number (Optional)
+                            </label>
+
+                            <input
+                                type="tel"
+                                id="phone"
+                                name="phone"
+                                autocomplete="tel"
+                            >
+                        </div>
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+                                <label for="wedding-date">
+                                    Wedding Date (Optional)
+                                </label>
+
+                                <input
+                                    type="date"
+                                    id="wedding-date"
+                                    name="weddingDate"
+                                >
+                            </div>
+
+
+                        <div class="form-group">
+                            <label for="guest-count">
+                                Estimated Guest Count
+                            </label>
+
+                            <select id="guest-count" name="guestCount">
+                                <option value="">Select guest range (optional)</option>
+                                <option value="1-30">1–30 guests</option>
+                                <option value="31-50">31–50 guests</option>
+                                <option value="51-100">51–100 guests</option>
+                                <option value="101-150">101–150 guests</option>
+                                <option value="151-200">151–200 guests</option>
+                                <option value="201-300">201–300 guests</option>
+                                <option value="301+">More than 300 guests</option>
+                                <option value="unsure">Not sure yet</option>
+                            </select>
+                        </div>
+
+
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">
+                                Service Interested In *
+                            </label>
+
+                            <select
+                                id="service"
+                                name="service"
+                                required
+                            >
+                                <option value="">
+                                    Select a service
+                                </option>
+
+                                <option value="full">
+                                    Full Wedding Planning
+                                </option>
+
+                                <option value="partial">
+                                    Partial Wedding Planning
+                                </option>
+
+                                <option value="day">
+                                    On-the-Day Coordination
+                                </option>
+
+                                <option value="unsure">
+                                    Not Sure Yet
+                                </option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">
+                                Tell Us About Your Wedding *
+                            </label>
+
+                            <textarea
+                                id="message"
+                                name="message"
+                                rows="5"
+                                minlength="10"
+                                maxlength="2000"
+                                placeholder="Share your ideas, preferred location, or anything you'd like us to know..."
+                                required
+                            ></textarea>
+                        </div>
+
+                        <button type="submit"
+                                class="contact-submit">
+                            Send Enquiry
+                        </button>
+
+                        <p id="form-feedback"
+                        class="form-feedback"
+                        role="status"
+                        aria-live="polite"></p>
+                    </form>
+
+                    <!-- Form Success Dialog -->
+                    <dialog id="success-dialog" class="success-dialog"
+                            aria-labelledby="success-title"
+                            aria-describedby="success-description">
+
+                        <div class="success-dialog-content">
+
+                            <span class="success-icon" aria-hidden="true">
+                                ✓
+                            </span>
+
+                            <h2 id="success-title">
+                                Enquiry Form Completed!
+                            </h2>
+
+                            <p id="success-description">
+                                Your details have passed validation successfully.
+                            </p>
+
+                            <p class="success-note">
+                                This is a demonstration website.
+                                No message has been sent or stored.
+                            </p>
+
+                            <button type="button"
+                                    id="success-close"
+                                    class="button-primary">
+                                Continue Exploring
+                            </button>
+
+                        </div>
+                    </dialog>
+
+                    <p class="form-privacy">
+                        This is a demonstration enquiry form.
+                        No information is sent to a server.
+                    </p>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Frequently Asked Questions -->
+        <section class="faq-section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <h2>Frequently Asked Questions</h2>
+                </div>
+
+                <div class="faq-list">
+
+                    <details>
+                        <summary>
+                            When should we start planning our wedding?
+                        </summary>
+
+                        <p>
+                            Many couples begin planning around
+                            12 to 18 months before their wedding,
+                            although timelines can vary depending
+                            on the celebration and venue.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>
+                            Can we book help if we've already started planning?
+                        </summary>
+
+                        <p>
+                            Absolutely. Partial Wedding Planning
+                            is designed for couples who have
+                            already made progress and would
+                            appreciate additional guidance.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>
+                            Which planning package should we choose?
+                        </summary>
+
+                        <p>
+                            The right package depends on how
+                            much assistance you need. You can
+                            explore our Services page or select
+                            "Not Sure Yet" when making an enquiry.
+                        </p>
+                    </details>
+                    
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+
+            <div>
+                <h2>Vow & Bloom</h2>
+                <p class="footer-subtitle">WEDDING PLANNING</p>
+                <p>
+                    Thoughtfully planned celebrations,
+                    beautifully remembered.
+                </p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <nav aria-label="Footer navigation">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div>
+                <h3>Let's Connect</h3>
+                <p>
+                    Have a wedding in mind?
+                    We'd love to hear from you.
+                </p>
+                <a href="contact.html">Send an Enquiry</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Vow & Bloom. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
